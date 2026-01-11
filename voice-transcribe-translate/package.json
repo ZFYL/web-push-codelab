@@ -1,0 +1,20 @@
+{
+  "name": "voice-transcribe-translate",
+  "version": "1.0.0",
+  "description": "Live AI voice transcription and translation app using ElevenLabs Scribe v2 API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "voice",
+    "transcription",
+    "translation",
+    "elevenlabs",
+    "speech-to-text",
+    "ai"
+  ],
+  "author": "",
+  "license": "MIT"
+}
